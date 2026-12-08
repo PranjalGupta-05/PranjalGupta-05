@@ -62,7 +62,8 @@ status:     Open to interesting problems 🟢
 
 | | |
 |---|---|
-| 🏅 | 400+ DSA problems solved |
+| 🏅 | 400+ DSA Problems solved |
+| 🏅 | 200+ Competitive Coding Problems solved |
 | ☁️ | Microsoft Elevate Azure Intern |
 | 🎓 | ServiceNow Virtual Intern |
 | 🎓 | Software Developer Intern at Heal Bharat Services |
